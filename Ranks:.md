@@ -43,4 +43,5 @@ You need 50000 Points to get Rank PEXZ
 ## Rank LUL
 You need 100000 Points and must have finished a 10 Stars Map
 
-# MORE COMMING SOON
+## Rank MEGL
+You need 1000000 Points and must have finished a 30 Stars Map
