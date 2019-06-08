@@ -32,3 +32,15 @@ You need 15000 Points to get Rank XS+
 
 ## Rank EXZ
 You need 20000 Points to get Rank EXZ
+
+## Rank PEXZ
+You need 50000 Points to get Rank PEXZ
+
+
+***
+# Hard to get Ranks
+
+## Rank LUL
+You need 100000 Points and must have finished a 10 Stars Map
+
+# MORE COMMING SOON
